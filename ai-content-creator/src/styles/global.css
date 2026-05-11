@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg:           #f8f9fb;
+  --bg-alt:       #ffffff;
+  --surface:      #ffffff;
+  --surface2:     #f1f3f7;
+  --surface3:     #e8ecf2;
+
+  --border:       #dde2ec;
+  --border-strong:#c4cad8;
+
+  --text:         #0f1624;
+  --text-2:       #3d4a63;
+  --text-muted:   #7a859e;
+
+  --accent:       #2563eb;
+  --accent-light: #eff4ff;
+  --accent-hover: #1d4ed8;
+  --accent-glow:  rgba(37, 99, 235, 0.15);
+
+  --green:        #059669;
+  --green-light:  #ecfdf5;
+  --red:          #dc2626;
+  --red-light:    #fef2f2;
+  --amber:        #d97706;
+  --amber-light:  #fffbeb;
+
+  --radius-sm:    6px;
+  --radius:       10px;
+  --radius-lg:    16px;
+  --radius-xl:    24px;
+
+  --shadow-sm:    0 1px 3px rgba(15,22,36,0.06), 0 1px 2px rgba(15,22,36,0.04);
+  --shadow:       0 4px 12px rgba(15,22,36,0.08), 0 2px 4px rgba(15,22,36,0.04);
+  --shadow-lg:    0 12px 32px rgba(15,22,36,0.10), 0 4px 8px rgba(15,22,36,0.06);
+  --shadow-accent:0 8px 24px rgba(37,99,235,0.20);
+
+  --font-sans:    'Sora', system-ui, sans-serif;
+  --font-serif:   'Lora', Georgia, serif;
+  --font-mono:    'JetBrains Mono', monospace;
+
+  --transition:   all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-sans);
+  border: none;
+  background: none;
+  transition: var(--transition);
+}
+
+input, textarea, select {
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--accent-light);
+  color: var(--accent);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface2);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
